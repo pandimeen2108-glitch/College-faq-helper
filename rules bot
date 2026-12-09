@@ -1,0 +1,14 @@
+print("Hello! I am a college helper.Type bye to stop.")
+while True:
+    question=input("You:").lower()
+    if question =="bye":
+        print("Bot:goodbye!")
+        break
+    elif "library" in question:
+       print("Bot: The Library is open 8:30 am to 6:00 pm,monday to saturday")
+    elif "bus" in question:
+       print("Bot: apply for a bus pass at the transport office")
+    else:
+       print("Bot: I don't have contact the office")
+    
+    rule of bot 3
